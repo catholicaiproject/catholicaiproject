@@ -371,3 +371,196 @@ main > ul:not(.source-list) li {
     font-size: 1rem;
   }
 }
+
+/* Home page: hero, scope bar, bio, talks */
+
+.nav a.nav-cta {
+  margin-left: 0.4rem;
+  color: #ffffff;
+  background: var(--blue);
+}
+
+.nav a.nav-cta:hover {
+  color: #ffffff;
+  background: var(--blue-dark);
+}
+
+.hero {
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  max-width: 14ch;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.25rem;
+  border: 2px solid var(--blue);
+  border-radius: 999px;
+  background: var(--blue);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
+  color: #ffffff;
+}
+
+.button-secondary {
+  background: transparent;
+  color: var(--blue);
+}
+
+.button-secondary:hover {
+  background: var(--surface-muted);
+  color: var(--blue-dark);
+}
+
+.about-me {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.about-me h2 {
+  margin-top: 0;
+}
+
+.portrait {
+  position: relative;
+  width: 180px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--gold-soft);
+  color: var(--blue-dark);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.portrait img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.talk-list {
+  list-style: none;
+  margin: 0.7rem 0 1.5rem;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.talk-list li {
+  margin: 0;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.talk-list .talk-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.talk-list h3 {
+  margin: 0.3rem 0 0;
+  font-size: 1.12rem;
+}
+
+.talk-list h3 a {
+  color: var(--blue-dark);
+}
+
+@media (max-width: 760px) {
+  .about-me {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .portrait {
+    width: 130px;
+    font-size: 2.2rem;
+  }
+
+  .nav a.nav-cta {
+    margin-left: 0;
+  }
+}
+
+.hero h1 {
+  max-width: 22ch;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.08;
+}
+
+
+.scope {
+  margin: 0 0 3rem;
+  padding: 1.4rem 1rem 1.5rem;
+  text-align: center;
+  border-top: 2px solid var(--gold-soft);
+  border-bottom: 2px solid var(--gold-soft);
+  background: rgba(246, 241, 232, 0.5);
+}
+
+.scope .eyebrow {
+  margin-bottom: 0.7rem;
+}
+
+.scope ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem 0;
+}
+
+.scope li {
+  color: var(--blue-dark);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.scope li + li::before {
+  content: "\25C6";
+  margin: 0 1.1rem;
+  color: var(--gold);
+  font-size: 0.55rem;
+  vertical-align: middle;
+}
+
+@media (max-width: 760px) {
+  .scope li {
+    font-size: 1.1rem;
+  }
+
+  .scope li + li::before {
+    margin: 0 0.7rem;
+  }
+}
